@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F1 Driver Fingerprint &amp; Telemetry Anomaly Detector</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root { --bg: #0b0e14; --card: #131822; --border: #232a3b; --text: #e6edf3; --muted: #8b949e; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+    .tag { display: inline-block; background: rgba(56,189,248,0.15); color: #38bdf8; border: 1px solid rgba(56,189,248,0.35); padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+    .kpi-label { color: var(--muted); font-size: 0.82rem; text-transform: uppercase; }
+    .kpi-val { font-size: 1.65rem; font-weight: 700; margin-top: 0.25rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="tag">2025 F1 Season · IsolationForest + XGBoost</span>
+      <h1>F1 Driver Fingerprint &amp; Telemetry Anomaly Detector</h1>
+    </header>
+    <section class="grid">
+      <div class="card"><div class="kpi-label">Events</div><div class="kpi-val">28</div></div>
+      <div class="card"><div class="kpi-label">Drivers</div><div class="kpi-val">10</div></div>
+      <div class="card"><div class="kpi-label">Anomaly Model</div><div class="kpi-val">IsolationForest</div></div>
+      <div class="card"><div class="kpi-label">Contamination</div><div class="kpi-val">5%</div></div>
+    </section>
+  </div>
+</body>
+</html>
